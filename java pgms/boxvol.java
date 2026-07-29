@@ -1,3 +1,4 @@
+import java.util.Scanner;
 
 class Box {
     double width;
@@ -12,10 +13,14 @@ class Box {
 public class boxvol {
     public static void main(String[] args) {
         Box mybox = new Box();
+        Scanner scanner = new Scanner(System.in);
 
-        mybox.width = 10;
-        mybox.height = 20;
-        mybox.depth = 15;
+        System.out.print("Enter width: ");
+        mybox.width = scanner.nextDouble();
+        System.out.print("Enter height: ");
+        mybox.height = scanner.nextDouble();
+        System.out.print("Enter depth: ");
+        mybox.depth = scanner.nextDouble();
 
         double vol = mybox.volume();
         System.out.println("Volume is " + vol);
