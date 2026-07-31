@@ -1,4 +1,5 @@
-public import java.util.Scanner;
+
+import java.util.Scanner;
 
 class Box {
     double width;
@@ -25,6 +26,4 @@ public class boxvoluser {
         double vol = mybox.volume();
         System.out.println("Volume is " + vol);
     }
-} {
-    
-}
+} 
