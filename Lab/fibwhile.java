@@ -8,10 +8,11 @@ public class fibwhile{
         int a=0; 
         int b=1;
         System.out.println("Fibonacci series up to " +num+ ":");
-        System.out.println(a+"\n"+b+"\n");
-        
+        System.out.println(a+"\n"+b);
+        int i=1;
         int c=a+b;
-        while (c<=num) {
+        while (i<num-1) {
+            i++;
             System.out.println(c);
             a=b;
             b=c;
