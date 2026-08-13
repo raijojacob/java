@@ -1,4 +1,4 @@
-//package javapgms;
+package javapgms;
 import java.util.Scanner;
 
 class Box{
